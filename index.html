@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>安逸成都——成都文旅宣传</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- ========== ① 顶部导航区：logo 居左，菜单居右，垂直居中 ========== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">成</span>
+        <span class="brand-text">安逸成都</span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#home">首页</a>
+        <a href="#attractions">景点推荐</a>
+        <a href="#food">特色美食</a>
+        <a href="#message">城市寄语</a>
+        <a href="#footer">联系我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== ② 首屏 Banner：背景占位大图 + 文字水平垂直居中 ========== -->
+    <section class="banner" id="home">
+      <div class="banner-content">
+        <p class="banner-kicker">天府之国 · 休闲之都</p>
+        <h1>安逸成都</h1>
+        <p class="banner-desc">在熊猫的慢时光里，遇见茶馆、古街与三国往事。<br>一座来了就不想离开的城市，等你来摆龙门阵。</p>
+        <a class="banner-btn" href="#attractions">开启成都之旅</a>
+      </div>
+    </section>
+
+    <!-- ========== ③ 景点推荐：标题 + 自动换行的 flex 卡片列表 ========== -->
+    <section class="section attractions" id="attractions">
+      <div class="container section-inner">
+        <div class="section-heading">
+          <h2>景点推荐</h2>
+          <p>从竹林萌主到红墙古巷，一眼读懂成都的闲适与底蕴。</p>
+        </div>
+
+        <div class="card-list">
+          <article class="card">
+            <img src="https://placehold.co/600x360/008B74/FFFFFF?text=Panda+Base" alt="天府熊猫基地占位图">
+            <div class="card-body">
+              <h3>天府熊猫基地</h3>
+              <p>竹林深处，与憨态可掬的大熊猫不期而遇，看天府萌主的惬意日常。</p>
+              <span class="card-tag">熊猫 · 自然</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://placehold.co/600x360/0A7A68/FFFFFF?text=Kuanzhai+Alley" alt="宽窄巷子占位图">
+            <div class="card-body">
+              <h3>宽窄巷子</h3>
+              <p>青砖灰瓦的清代街巷，盖碗茶、掏耳朵、川剧变脸，慢生活就在这里。</p>
+              <span class="card-tag">古街 · 慢生活</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://placehold.co/600x360/F27C38/FFFFFF?text=Jinli+Street" alt="锦里古街占位图">
+            <div class="card-body">
+              <h3>锦里古街</h3>
+              <p>红灯笼映着川西民居，小吃摊与手艺人，一盏灯火一段三国往事。</p>
+              <span class="card-tag">民俗 · 夜游</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://placehold.co/600x360/116B5C/FFFFFF?text=Wuhou+Shrine" alt="武侯祠占位图">
+            <div class="card-body">
+              <h3>武侯祠</h3>
+              <p>红墙竹影，曲径通幽，寻访三国文化，感受蜀地历史的厚重风骨。</p>
+              <span class="card-tag">三国 · 人文</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ④ 特色美食板块：与景点一致的 flex 卡片布局 ========== -->
+    <section class="section food" id="food">
+      <div class="container section-inner">
+        <div class="section-heading">
+          <h2>特色美食</h2>
+          <p>麻辣鲜香是底色，烟火气是日常，一口川味便是半座成都。</p>
+        </div>
+
+        <div class="card-list">
+          <article class="card food-card">
+            <img src="https://placehold.co/600x360/F27C38/FFFFFF?text=Hot+Pot" alt="成都火锅占位图">
+            <div class="card-body">
+              <h3>成都火锅</h3>
+              <p>牛油翻滚，花椒飘香，一锅煮出成都人的热情与豪爽。</p>
+              <span class="card-tag">麻辣 · 招牌</span>
+            </div>
+          </article>
+
+          <article class="card food-card">
+            <img src="https://placehold.co/600x360/E56B2D/FFFFFF?text=Dandan+Noodles" alt="担担面占位图">
+            <div class="card-body">
+              <h3>担担面</h3>
+              <p>芽菜肉臊，红油飘香，街巷里代代相传的经典小吃。</p>
+              <span class="card-tag">街巷 · 小吃</span>
+            </div>
+          </article>
+
+          <article class="card food-card">
+            <img src="https://placehold.co/600x360/008B74/FFFFFF?text=Zhongshui+Jiaozi" alt="钟水饺占位图">
+            <div class="card-body">
+              <h3>钟水饺</h3>
+              <p>皮薄馅嫩，红油蒜香，甜辣交织的老成都味道。</p>
+              <span class="card-tag">老字号 · 甜辣</span>
+            </div>
+          </article>
+
+          <article class="card food-card">
+            <img src="https://placehold.co/600x360/0A7A68/FFFFFF?text=Longchao+Shou" alt="龙抄手占位图">
+            <div class="card-body">
+              <h3>龙抄手</h3>
+              <p>汤清味鲜，皮薄如纸，晨光里的一碗暖意刚刚好。</p>
+              <span class="card-tag">汤鲜 · 早点</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ⑤ 城市寄语：文字居中 ========== -->
+    <section class="message" id="message">
+      <div class="message-inner">
+        <h2>一座来了就不想离开的城市</h2>
+        <p>慢下来，喝一碗盖碗茶，摆一场龙门阵。<br>把日子过成诗，把成都装进记忆里。</p>
+        <span class="message-line" aria-hidden="true"></span>
+        <p class="message-sign">—— 安逸成都 · 静候知音</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== ⑥ 页脚：flex 均分三栏，垂直居中 ========== -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h3>地址</h3>
+          <p>成都市青羊区人民中路一段 88 号<br>成都文旅服务中心</p>
+        </div>
+        <div class="footer-col">
+          <h3>联系</h3>
+          <p>电话：028-8888 8888<br>邮箱：hello@chengdutravel.example</p>
+        </div>
+        <div class="footer-col">
+          <h3>公众号</h3>
+          <div class="qr-placeholder" role="img" aria-label="公众号二维码占位">二维码<br>占位</div>
+          <p>关注「安逸成都」官方微信</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 安逸成都 · 成都文旅宣传页（演示用途，图片均为占位图）</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
